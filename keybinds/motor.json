@@ -1,0 +1,8 @@
+{
+  "format": "penteract-keybind",
+  "version": 1,
+  "id": "motor",
+  "name": "Motor",
+  "description": "Drive a Motor joint while held.",
+  "default": "KeyK"
+}

@@ -1,0 +1,8 @@
+{
+  "format": "penteract-keybind",
+  "version": 1,
+  "id": "winch",
+  "name": "Winch",
+  "description": "Pull a Winch in while held.",
+  "default": "Semicolon"
+}

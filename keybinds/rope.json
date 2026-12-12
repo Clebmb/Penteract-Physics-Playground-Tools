@@ -1,0 +1,8 @@
+{
+  "format": "penteract-keybind",
+  "version": 1,
+  "id": "rope",
+  "name": "Rope tool",
+  "description": "Arm the Rope tool without the T menu.",
+  "default": "KeyO"
+}

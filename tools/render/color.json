@@ -1,0 +1,16 @@
+{
+  "id": "physicsplayground:color",
+  "name": "Color",
+  "description": "Paint a prop one colour.",
+  "tool": {
+    "mode": true,
+    "category": "render",
+    "hint": "Paint a prop one colour.",
+    "targets": ["props"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.4, 0.75, 1], "range": 10 },
+    "options": [
+      { "key": "colour", "label": "Colour", "type": "text", "default": "#ffffff", "maxLength": 7 },
+      { "key": "alpha", "label": "Alpha", "type": "number", "default": 255, "min": 0, "max": 255, "step": 1 }
+    ]
+  }
+}

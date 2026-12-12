@@ -1,0 +1,18 @@
+{
+  "id": "physicsplayground:axis",
+  "name": "Axis",
+  "description": "Hinge two props on an axle.",
+  "tool": {
+    "mode": true,
+    "category": "constraints",
+    "hint": "Hinge two props on an axle.",
+    "targets": ["props"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.35, 0.85, 0.45], "range": 10 },
+    "options": [
+      { "key": "force", "label": "Force limit", "type": "number", "default": 0, "min": 0, "max": 100000, "step": 100 },
+      { "key": "torque", "label": "Torque limit", "type": "number", "default": 0, "min": 0, "max": 100000, "step": 100 },
+      { "key": "friction", "label": "Hinge friction", "type": "number", "default": 0, "min": 0, "max": 100, "step": 0.5 },
+      { "key": "no_collide", "label": "No collide", "type": "toggle", "default": false }
+    ]
+  }
+}

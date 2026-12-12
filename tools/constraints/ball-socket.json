@@ -1,0 +1,17 @@
+{
+  "id": "physicsplayground:ball-socket",
+  "name": "Ball Socket",
+  "description": "Join two props at a free joint.",
+  "tool": {
+    "mode": true,
+    "category": "constraints",
+    "hint": "Join two props at a free joint.",
+    "targets": ["props"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.35, 0.85, 0.45], "range": 10 },
+    "options": [
+      { "key": "force", "label": "Force limit", "type": "number", "default": 0, "min": 0, "max": 100000, "step": 100 },
+      { "key": "limits", "label": "Advanced limits", "type": "toggle", "default": false },
+      { "key": "cone", "label": "Cone limit", "type": "number", "default": 45, "min": 0, "max": 180, "step": 1 }
+    ]
+  }
+}

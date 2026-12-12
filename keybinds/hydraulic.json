@@ -1,0 +1,8 @@
+{
+  "format": "penteract-keybind",
+  "version": 1,
+  "id": "hydraulic",
+  "name": "Hydraulic",
+  "description": "Drive a Hydraulic joint while held.",
+  "default": "KeyJ"
+}

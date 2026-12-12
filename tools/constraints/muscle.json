@@ -1,0 +1,17 @@
+{
+  "id": "physicsplayground:muscle",
+  "name": "Muscle",
+  "description": "Move two props closer on a key.",
+  "tool": {
+    "mode": true,
+    "category": "constraints",
+    "hint": "Move two props closer on a key.",
+    "targets": ["props"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.35, 0.85, 0.45], "range": 10 },
+    "options": [
+      { "key": "speed", "label": "Speed", "type": "number", "default": 10, "min": 1, "max": 100, "step": 1 },
+      { "key": "force", "label": "Force", "type": "number", "default": 5000, "min": 1, "max": 100000, "step": 100 },
+      { "key": "key", "label": "Key binding", "type": "choice", "default": "E", "choices": ["E", "R", "F", "G"] }
+    ]
+  }
+}

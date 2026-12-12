@@ -1,0 +1,17 @@
+{
+  "id": "physicsplayground:dynamite",
+  "name": "Dynamite",
+  "description": "Explode after a fuse.",
+  "tool": {
+    "mode": true,
+    "category": "construction",
+    "hint": "Explode after a fuse.",
+    "targets": ["props"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.95, 0.7, 0.25], "range": 10 },
+    "options": [
+      { "key": "fuse", "label": "Fuse", "type": "number", "default": 3, "min": 0.5, "max": 30, "step": 0.5 },
+      { "key": "damage", "label": "Damage", "type": "number", "default": 100, "min": 0, "max": 1000, "step": 5 },
+      { "key": "radius", "label": "Radius", "type": "number", "default": 5, "min": 0.5, "max": 20, "step": 0.5 }
+    ]
+  }
+}

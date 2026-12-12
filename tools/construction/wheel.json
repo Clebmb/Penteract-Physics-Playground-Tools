@@ -1,0 +1,18 @@
+{
+  "id": "physicsplayground:wheel",
+  "name": "Wheel",
+  "description": "Add a turning wheel.",
+  "tool": {
+    "mode": true,
+    "category": "construction",
+    "hint": "Add a turning wheel.",
+    "targets": ["props"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.95, 0.7, 0.25], "range": 10 },
+    "options": [
+      { "key": "friction", "label": "Friction", "type": "number", "default": 1, "min": 0, "max": 10, "step": 0.1 },
+      { "key": "suspension", "label": "Suspension", "type": "number", "default": 1, "min": 0, "max": 10, "step": 0.1 },
+      { "key": "power", "label": "Motor power", "type": "number", "default": 100, "min": 0, "max": 10000, "step": 10 },
+      { "key": "reverse", "label": "Reverse", "type": "toggle", "default": false }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format": "penteract-keybind",
+  "version": 1,
+  "id": "muscle",
+  "name": "Muscle",
+  "description": "Shorten a Muscle while held.",
+  "default": "KeyL"
+}

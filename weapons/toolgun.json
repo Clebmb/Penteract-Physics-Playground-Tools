@@ -1,0 +1,27 @@
+{
+  "id": "physicsplayground:toolgun",
+  "name": "Tool Gun",
+  "description": "One gun for the stock Tool Gun tools. T opens the tool menu.",
+  "weapon": {
+    "style": "gun",
+    "capacity": 0,
+    "reserve": 0,
+    "ammoPerShot": 0,
+    "automatic": false,
+    "viewModel": "script-gun",
+    "worldModel": "script-gun",
+    "slot": 12,
+    "screen": true,
+    "recolor": true,
+    "toolMenu": true,
+    "clips": {
+      "idle": 3.2,
+      "equip": 0.65,
+      "fire": 0.32,
+      "sustained": 1,
+      "release": 0.28
+    }
+  },
+  "spawn": { "hidden": true },
+  "tags": ["tool", "toolgun"]
+}

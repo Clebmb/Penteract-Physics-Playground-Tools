@@ -1,0 +1,35 @@
+{
+  "format": "penteract-plugin",
+  "manifestVersion": 2,
+  "id": "physicsplayground.tools",
+  "name": "Physics Playground Tools",
+  "version": "1.0.0",
+  "summary": "The stock Garry's Mod Tool Gun tools in one Tool Gun, with one T menu and per-tool options.",
+  "author": {
+    "name": "Penteract"
+  },
+  "icon": "icons/icon.png",
+  "tags": [
+    "script",
+    "weapon",
+    "tool"
+  ],
+  "requires": {
+    "api": 2,
+    "capabilities": [
+      "read.world",
+      "spawn",
+      "rules",
+      "transform",
+      "camera",
+      "ui"
+    ]
+  },
+  "contributes": {
+    "scripts": "scripts/",
+    "tools": "tools/",
+    "weapons": "weapons/",
+    "spawn": "spawn/",
+    "keybinds": "keybinds/"
+  }
+}

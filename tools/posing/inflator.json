@@ -1,0 +1,16 @@
+{
+  "id": "physicsplayground:inflator",
+  "name": "Inflator",
+  "description": "Make a body fat or thin.",
+  "tool": {
+    "mode": true,
+    "category": "posing",
+    "hint": "Make a body fat or thin.",
+    "targets": ["npcs", "players"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.8, 0.5, 0.95], "range": 10 },
+    "options": [
+      { "key": "part", "label": "Body part", "type": "choice", "default": "Chest", "choices": ["Head", "Chest", "Arm", "Leg"] },
+      { "key": "scale", "label": "Scale", "type": "number", "default": 1.5, "min": 0.5, "max": 4, "step": 0.1 }
+    ]
+  }
+}

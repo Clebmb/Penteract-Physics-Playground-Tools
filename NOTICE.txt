@@ -1,0 +1,5 @@
+Physics Playground Tools 0.1.0 (physicsplayground.tools)
+Author: Penteract
+
+Packed with Penteract's plugin:pack. This archive contains declarative content only;
+no editor-side JavaScript is ever downloaded or run from a plugin package.

@@ -1,0 +1,16 @@
+{
+  "id": "physicsplayground:face-poser",
+  "name": "Face Poser",
+  "description": "Change a face.",
+  "tool": {
+    "mode": true,
+    "category": "posing",
+    "hint": "Change a face.",
+    "targets": ["npcs", "players"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.8, 0.5, 0.95], "range": 10 },
+    "options": [
+      { "key": "expression", "label": "Expression", "type": "choice", "default": "Neutral", "choices": ["Neutral", "Happy", "Angry", "Sad"] },
+      { "key": "amount", "label": "Amount", "type": "number", "default": 1, "min": 0, "max": 1, "step": 0.05 }
+    ]
+  }
+}

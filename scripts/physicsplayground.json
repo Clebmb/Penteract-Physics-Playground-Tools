@@ -1,0 +1,7 @@
+{
+  "id": "physicsplayground-boot",
+  "name": "Physics Playground Tools",
+  "language": "js",
+  "description": "Boot script: logs that the plugin payload loaded. Replaced by the tool scripts in PP02.",
+  "source": "function onStart(ctx) {\n  ctx.log(\"Physics Playground Tools ready\");\n}\n"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "physicsplayground:thruster",
+  "name": "Thruster",
+  "description": "Push a prop with a force.",
+  "tool": {
+    "mode": true,
+    "category": "construction",
+    "hint": "Push a prop with a force.",
+    "targets": ["props"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.95, 0.7, 0.25], "range": 10 },
+    "options": [
+      { "key": "force", "label": "Force", "type": "number", "default": 1000, "min": 1, "max": 100000, "step": 100 },
+      { "key": "angle", "label": "Angle", "type": "number", "default": 0, "min": -180, "max": 180, "step": 5 },
+      { "key": "key", "label": "Key binding", "type": "choice", "default": "E", "choices": ["E", "R", "F", "G"] },
+      { "key": "toggle", "label": "Toggle", "type": "toggle", "default": true },
+      { "key": "effect", "label": "Effect", "type": "choice", "default": "Smoke", "choices": ["None", "Smoke", "Fire"] }
+    ]
+  }
+}

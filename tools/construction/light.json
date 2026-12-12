@@ -1,0 +1,17 @@
+{
+  "id": "physicsplayground:light",
+  "name": "Light",
+  "description": "Place a light.",
+  "tool": {
+    "mode": true,
+    "category": "construction",
+    "hint": "Place a light.",
+    "targets": ["props", "world"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.95, 0.7, 0.25], "range": 10 },
+    "options": [
+      { "key": "colour", "label": "Colour", "type": "text", "default": "#ffffff", "maxLength": 7 },
+      { "key": "brightness", "label": "Brightness", "type": "number", "default": 1, "min": 0, "max": 5, "step": 0.1 },
+      { "key": "distance", "label": "Distance", "type": "number", "default": 10, "min": 1, "max": 100, "step": 1 }
+    ]
+  }
+}

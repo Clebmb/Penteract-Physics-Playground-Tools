@@ -1,0 +1,15 @@
+{
+  "id": "physicsplayground:no-collide",
+  "name": "No-Collide",
+  "description": "Stop two props touching.",
+  "tool": {
+    "mode": true,
+    "category": "construction",
+    "hint": "Stop two props touching.",
+    "targets": ["props"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.95, 0.7, 0.25], "range": 10 },
+    "options": [
+      { "key": "restore", "label": "Restore collisions", "type": "toggle", "default": false }
+    ]
+  }
+}

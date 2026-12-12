@@ -1,0 +1,17 @@
+{
+  "id": "physicsplayground:winch",
+  "name": "Winch",
+  "description": "Wind a rope in and out.",
+  "tool": {
+    "mode": true,
+    "category": "constraints",
+    "hint": "Wind a rope in and out.",
+    "targets": ["props"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.35, 0.85, 0.45], "range": 10 },
+    "options": [
+      { "key": "speed", "label": "Speed", "type": "number", "default": 10, "min": 1, "max": 100, "step": 1 },
+      { "key": "force", "label": "Force limit", "type": "number", "default": 0, "min": 0, "max": 100000, "step": 100 },
+      { "key": "key", "label": "Key binding", "type": "choice", "default": "E", "choices": ["E", "R", "F", "G"] }
+    ]
+  }
+}

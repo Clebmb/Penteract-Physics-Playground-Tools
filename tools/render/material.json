@@ -1,0 +1,15 @@
+{
+  "id": "physicsplayground:material",
+  "name": "Material",
+  "description": "Change a prop's material.",
+  "tool": {
+    "mode": true,
+    "category": "render",
+    "hint": "Change a prop's material.",
+    "targets": ["props"],
+    "ghost": { "kind": "box", "size": [0.5, 0.5, 0.5], "color": [0.4, 0.75, 1], "range": 10 },
+    "options": [
+      { "key": "material", "label": "Material", "type": "choice", "default": "Default", "choices": ["Default", "Wood", "Metal", "Glass", "Plastic"] }
+    ]
+  }
+}

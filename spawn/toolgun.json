@@ -1,0 +1,6 @@
+{
+  "id": "physicsplayground:toolgun-row",
+  "name": "Tool Gun",
+  "tag": "tool",
+  "action": { "kind": "weapon", "id": "physicsplayground:toolgun" }
+}
