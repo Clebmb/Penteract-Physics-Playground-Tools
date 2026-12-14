@@ -9,13 +9,15 @@ Requires Penteract 0.1.0 or later. Plugin version 1.0.0, id `physicsplayground.t
 
 ## What it does
 
-- **T opens the menu.** With the Tool Gun in hand, T opens and closes the tool menu, and Escape closes it too. The
-  menu has four tabs — Constraints 11, Construction 13, Posing 4, Render 5 — with no Other tab. The built-in Script
-  Gun keeps its slot, its screen and its behaviour; the Hand of God keeps its own wheel.
-- **Options are typed and saved.** Number, toggle, choice and text, with the declared defaults. A change applies
-  live and survives a page reload, and **Reset options** puts the defaults back.
-- **28 of the 33 tools work.** Each one below has an engine result that was measured, and the limit that comes with
-  it. The other 5 are gaps, listed further down.
+With the Tool Gun in hand, **T** opens and closes the tool menu, and Escape closes it too. The menu has four tabs:
+Constraints 11, Construction 13, Posing 4, Render 5, and no Other tab. The built-in Script Gun keeps its slot, its
+screen and its behaviour; the Hand of God keeps its own wheel.
+
+Options are typed and saved. Number, toggle, choice and text, with the declared defaults. A change applies live and
+survives a page reload, and **Reset options** puts the defaults back.
+
+28 of the 33 tools work. Each one below has an engine result that was measured, and the limit that comes with it. The
+other 5 are gaps, listed further down.
 
 | Tool | Measured | Limit |
 | --- | --- | --- |
@@ -119,11 +121,10 @@ helpers can be read in one place.
 
 ## Planned features
 
-The roadmap holds 57 tasks and **52 are done (91%)**. Five are open: two wait on you, and the rest are tools Play cannot yet carry.
-
-- **Waits on you.** Posing acceptance needs a loaded model with bones in a Play session (PP07.04), and the multiplayer check needs a second machine with a second client (PP08.03).
-- **Still gaps:** Pulley, Button, Face Poser, Inflator and Paint. Each keeps its row in the menu and in `docs/PARITY.md` with its status **Gap** and the engine feature it needs: a ratio it cannot apply, a pressable prop that fires an output, bone and face control, and surface paint outside Edit.
-- **How they close.** Each gap has a Penteract-side task queued. The tool ships the day the engine surface exists; none is cut or renamed in the meantime.
+The roadmap holds 57 tasks and 52 are done (91 %). What is left is the five tools Play cannot yet carry: Pulley,
+Button, Face Poser, Inflator and Paint. Each keeps its row in the menu and in `docs/PARITY.md`, marked **Gap**, with
+the engine feature it needs. Each one closes when that feature exists. No tool is cut or renamed in the meantime, and
+[What is not done](#what-is-not-done) gives the reason for each.
 
 ## License
 
