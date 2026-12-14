@@ -117,6 +117,14 @@ helpers can be read in one place.
 `ROADMAP.md` and `EVIDENCE.md` were kept by hand inside the Penteract working tree. Paths in them that start with
 `.plugins/` or `../../docs/` refer to that tree, not to this repository.
 
+## Planned features
+
+The roadmap holds 57 tasks and **52 are done (91%)**. Five are open: two wait on you, and the rest are tools Play cannot yet carry.
+
+- **Waits on you.** Posing acceptance needs a loaded model with bones in a Play session (PP07.04), and the multiplayer check needs a second machine with a second client (PP08.03).
+- **Still gaps:** Pulley, Button, Face Poser, Inflator and Paint. Each keeps its row in the menu and in `docs/PARITY.md` with its status **Gap** and the engine feature it needs: a ratio it cannot apply, a pressable prop that fires an output, bone and face control, and surface paint outside Edit.
+- **How they close.** Each gap has a Penteract-side task queued. The tool ships the day the engine surface exists; none is cut or renamed in the meantime.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
